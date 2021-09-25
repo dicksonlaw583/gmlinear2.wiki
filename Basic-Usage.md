@@ -9,7 +9,7 @@ v2 = [1, -3, 6];
 v1_1 = v1[1]; //4
 v1_plus_v2 = r3_add(v1, v2); //[-1, 1, 11]
 v1_minus_v2 = r3_subtract(v1, v2); //[-3, 7, -1]
-v1_dot_v2 = r3_dot(v1, v2); //-3
+v1_dot_v2 = r3_dot(v1, v2); //16
 v1_cross_v2 = r3_cross(v1, v2); //[39, 17, 2]
 ```
 
