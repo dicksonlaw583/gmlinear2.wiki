@@ -23,6 +23,9 @@
 
 ## Encoding and Decoding
 
+- String format: Each entry is written with 14 decimal digits, separated by commas. Rows are separated by semicolons.
+- Base64 format: Each entry is written as a 64-bit float to the buffer in row-major order, then encoded as base64.
+
 | Operation | r22 | r33 | r44 | rnn | rmn |
 | --- | --- | --- | --- | --- | --- |
 | Encode to string | `r22_encode_string(M)` | `r33_encode_string(M)` | `r44_encode_string(M)` | `rnn_encode_string(M)` | `rmn_encode_string(M)` |

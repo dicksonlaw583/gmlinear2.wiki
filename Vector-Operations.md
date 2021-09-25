@@ -39,6 +39,9 @@
 
 ## Encoding and Decoding
 
+- String format: Each entry is written with 14 decimal digits, separated by commas.
+- Base64 format: Each entry is written as a 64-bit float to the buffer, then encoded as base64.
+
 | Operation | r2 | r3 | r4 | rn |
 | --- | --- | --- | --- | --- |
 | Encode to string | `r2_encode_string(v)` | `r3_encode_string(v)` | `r4_encode_string(v)` | `rn_encode_string(v)` |
