@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Create a new matrix | `r22(...)` | `r33(...)` | `r44(...)` | `rnn(...)` | `rmn(...)` |
 | Create a new identity matrix | `r22()` | `r33()` | `r44()` | `rnn(n)` | N/A |
-| Create a new zero matrix | `r22_zeros()` | `r33_zeros()` | `r44_zeros()` | `rnn_zeros(n)` | `rmn_zeros(m, n)` |
+| Create a new zero matrix | `r22_zero()` | `r33_zero()` | `r44_zero()` | `rnn_zero(n)` | `rmn_zero(m, n)` |
 | Clone/copy a matrix | `r22_clone(M, <Mout>)` | `r33_clone(M, <Mout>)` | `r44_clone(M, <Mout>)` | `rnn_clone(M, <Mout>)` | `rmn_clone(M, <Mout>)` |
 
 ## Basic Operations
