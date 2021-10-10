@@ -32,3 +32,30 @@
 | Decode from string | `r22_decode_string(str, <Mout>)` | `r33_decode_string(str, <Mout>)` | `r44_decode_string(str, <Mout>)` | `rnn_decode_string(str, <Mout>)` | `rmn_decode_string(str, <Mout>)` |
 | Encode to base64 | `r22_encode_base64(M)` | `r33_encode_base64(M)` | `r44_encode_base64(M)` | `rnn_encode_base64(M)` | `rmn_encode_base64(M)`
 | Decode from base64 | `r22_decode_base64(enc, <Mout>)` | `r33_decode_base64(enc, <Mout>)` | `r44_decode_base64(enc, <Mout>)` | `rnn_decode_base64(enc, n, <Mout>)` | `rmn_decode_base64(enc, m, n, <Mout>)` |
+
+## Solving Linear Equations
+
+- `rmn_ref(M, <Mout>)`: Return M in row-echelon form.
+- `rmn_rref(M, <Mout>)`: Return M in reduced row-echelon form.
+- `rmn_solve(M, b, <vout>, <nullspace>)`: Solve Mv = b for v. It returns 0 if there are no solutions, 1 if there is a unique solution, or 2 if there are more. If `<nullspace>` is specified, unit nullspace basis vectors are pushed into it.
+
+## Decompositions
+
+### QR Decomposition
+
+- `rmn_qr(M, Q, R)`: Perform QR decomposition on mxn matrix M, such that M=QR and:
+    - Q is a mxm orthogonal matrix
+    - R is a mxn upper-triangular matrix
+- `rmn_solve_qr(Q, R, b, <vout>)`: Solve QRv = b for v and return it. This will give the least-squares solution for Mv = b.
+
+### LU Decomposition
+    
+- `rnn_lu(M, L, U)`: Perform LU decomposition on nxn matrix M and return whether successful, such that M=LU and:
+    - L is a nxn lower-triangular matrix
+    - U is a nxn upper-triangular matrix
+- `rmn_solve_lu(L, U, b, <vout>)`: Solve LUv = b for v and return it.
+- `rnn_palu(M, P, L, U)`: Perform PA=LU decomposition on nxn matrix M, such that PM=LU and:
+    - P is a nxn permutation matrix
+    - L is a nxn lower-triangular matrix
+    - U is a nxn upper-triangular matrix
+- `rmn_solve_palu(P, L, U, b, <vout>)`: Solve LUv = Pb for v and return it.
