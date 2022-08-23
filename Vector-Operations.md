@@ -32,9 +32,11 @@
 | Operation | r2 | r3 | r4 | rn |
 | --- | --- | --- | --- | --- |
 | Euclidean norm | `r2_norm(v)` | `r3_norm(v)` | `r4_norm(v)` | `rn_norm(v)` |
+| Squared Euclidean norm | `r2_sqrnorm(v)` | `r3_sqrnorm(v)` | `r4_sqrnorm(v)` | `rn_sqrnorm(v)` |
 | Manhattan norm | `r2_1norm(v)` | `r3_1norm(v)` | `r4_1norm(v)` | `rn_1norm(v)` |
 | Maximum norm | `r2_maxnorm(v)` | `r3_maxnorm(v)` | `r4_maxnorm(v)` | `rn_maxnorm(v)` |
 | Euclidean distance | `r2_dist(v1, v2)` | `r3_dist(v1, v2)` | `r4_dist(v1, v2)` | `rn_dist(v1, v2)` |
+| Squared Euclidean distance | `r2_sqrdist(v)` | `r3_sqrdist(v)` | `r4_sqrdist(v)` | `rn_sqrdist(v)` |
 | Manhattan distance | `r2_1dist(v1, v2)` | `r3_1dist(v1, v2)` | `r4_1dist(v1, v2)` | `rn_1dist(v1, v2)` |
 
 ## Encoding and Decoding
@@ -96,3 +98,4 @@ These constants allow you to semantically access vector entries.
 | `COMP_GREEN` | 1 |
 | `COMP_BLUE` | 2 |
 | `COMP_ALPHA` | 3 |
+
