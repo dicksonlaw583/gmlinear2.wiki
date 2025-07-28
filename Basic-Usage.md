@@ -37,7 +37,7 @@ M1_times_v = r22_transform(M1, v); //[1, 1]
 
 ## Overwriting an Existing Vector/Matrix
 
-GMLinear 2 functions that return a vector or matrix result have an optional `<vout>` or `<Mout>` parameter. If supplied, it will overwrite the provided vector or matrix, and return that directly instead.
+GMLinear 2 functions that return a vector or matrix result have an optional `[vout]` or `[Mout]` parameter. If supplied, it will overwrite the provided vector or matrix, and return that directly instead.
 
 *Compatibility Note: There used to be separate copies of these functions suffixed with `_to`. As of GMLinear 2.3.0, the functions ending in `_to` are deprecated and left in place only as macro aliases.*
 
